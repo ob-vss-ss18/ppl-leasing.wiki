@@ -2,17 +2,19 @@ Welcome to the ppl-leasing wiki!
 
 #Datenbankschema
 
+<!-- Schema funktioniert so nicht. Klare Rollenverteilung wird benötigt -->
+
     CREATE TABLE Leasing (
         Leasing_ID INT PRIMARY KEY,
         Rabatt INT NOT NULL,
         Serviceflat BOOLEAN NOT NULL,
         Datum TIMESTAMP,
-        peak_flatrate BOOLEAN NOT NULL,
-        Testwert INT NOT NULL,
+        peak_flatrate FLOAT NOT NULL,
+        Testwert BOOLEAN NOT NULL,
         Versicherung BOOLEAN NOT NULL
     );
     CREATE TABLE Leased_Products (
         Leasing_ID INT references Leasing(Leasing_ID),
-        product_ID INT references product(product_id),
+        product_ID INT references product(product_ID),
         PRIMARY KEY (Leasing_ID, product_ID)
     );
