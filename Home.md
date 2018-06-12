@@ -20,7 +20,7 @@ Welcome to the ppl-leasing wiki!
     );
 
 
-|  Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
+| Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
 |-|-|-|-|-|-|-|
 | 1 | 12.06.2018 | 1 | True | False | False | 20 |
 
