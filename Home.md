@@ -18,3 +18,14 @@ Welcome to the ppl-leasing wiki!
         Product_ID INT NOT NULL,
         PRIMARY KEY (Leasing_ID, Product_ID)
     );
+
+
+|  Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
+|-|-|-|-|-|-|-|
+| 1 | 12.06.2018 | 1 | True | False | False | 20 |
+
+
+
+| Leasing_ID | Product_ID |
+|-|-|
+| 1 | 1 |
