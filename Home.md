@@ -22,10 +22,12 @@ Welcome to the ppl-leasing wiki!
 
 | Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
 |-|-|-|-|-|-|-|
-| 1 | 12.06.18 | 1 | True | False | False | 20 |
-
+| 1 | 2018-06-12 | 1 | True | False | False | 20 |
+| 2 | 2018-06-12 | 2 | False | True | False | 40 |
 
 
 | Leasing_ID | Product_ID |
 |-|-|
 | 1 | 1 |
+| 2 | 2 |
+| 2 | 3 |
