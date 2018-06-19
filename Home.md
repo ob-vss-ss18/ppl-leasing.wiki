@@ -18,7 +18,10 @@ Welcome to the ppl-leasing wiki!
         Product_ID INT NOT NULL,
         PRIMARY KEY (Leasing_ID, Product_ID)
     );
-[Aktueller Tabelleninhalt](https://dataclips.heroku.com/hjqdzkjgmvirqancsanqrejeailq-Leasing)
+
+[Aktueller Tabelleninhalt (Leasing)](https://dataclips.heroku.com/hjqdzkjgmvirqancsanqrejeailq-Leasing)
+
+[Aktueller Tabelleninhalt (Leased_Products)](https://dataclips.heroku.com/buvtprmtctvfpsjdveeflqkfnwuj-Leased_Products)
 
 | Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
 |-|-|-|-|-|-|-|
