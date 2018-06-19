@@ -5,7 +5,7 @@ Welcome to the ppl-leasing wiki!
 <!-- Schema funktioniert so nicht. Klare Rollenverteilung wird benötigt -->
 
     CREATE TABLE Leasing (
-        Leasing_ID INT PRIMARY KEY,
+        Leasing_ID SERIAL PRIMARY KEY,
         Datum TIMESTAMP,
         Kunden_ID INT NOT NULL,
         Testwert BOOLEAN NOT NULL,
