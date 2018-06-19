@@ -1,6 +1,6 @@
 Welcome to the ppl-leasing wiki!
 
-#Datenbankschema
+# Datenbankschema
 
 <!-- Schema funktioniert so nicht. Klare Rollenverteilung wird benötigt -->
 
@@ -18,7 +18,7 @@ Welcome to the ppl-leasing wiki!
         Product_ID INT NOT NULL,
         PRIMARY KEY (Leasing_ID, Product_ID)
     );
-
+[Aktueller Tabelleninhalt](https://dataclips.heroku.com/hjqdzkjgmvirqancsanqrejeailq-Leasing)
 
 | Leasing_ID | Datum | Kunden_ID | Testwert | Versicherung | Serviceflat | Rabatt
 |-|-|-|-|-|-|-|
